@@ -1,0 +1,72 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+h1, h3 {
+    text-align: center;
+}
+
+.input-section, .expenses-list {
+    margin: 20px 0;
+}
+
+.table thead th {
+    background-color: blueviolet;
+    color: white;
+}
+
+.btn {
+    font-size: 14px;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+
+
+
+.chart-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content */
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    text-align: center;
+    
+}
+
+.chart-container {
+    max-width: 400px;
+    width: 100%;
+}
+
+canvas {
+    max-width: 100%;
+    max-height: 400px;
+}
+
+
+
+
+
+.chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.chart-legend span {
+    margin: 5px 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
